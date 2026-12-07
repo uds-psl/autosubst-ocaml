@@ -133,7 +133,7 @@ module NotationGen = struct
   open Vernacexpr
   open GallinaGen
 
-  type g_assoc = Gramlib.Gramext.g_assoc = NonA | RightA | LeftA | BothA
+  type g_assoc = Notationextern.g_assoc = NonA | RightA | LeftA
 
   type t = VarConstr
          | VarInst

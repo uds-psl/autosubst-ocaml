@@ -143,7 +143,7 @@ let setup_coq () =
                 ntn_decl_scope = Some scope ;
                 ntn_decl_modifiers = [ CAst.make (Vernacexpr.SetLevel 70)
                 ; CAst.make (Vernacexpr.SetOnlyPrinting)
-                ; CAst.make (Vernacexpr.SetAssoc Gramlib.Gramext.NonA) ] ;
+                ; CAst.make (Vernacexpr.SetAssoc Notationextern.NonA) ] ;
                 ntn_decl_loc = None ;
               }) in
   let dummy_arrow = forall1_ (binder1_ "A") (ref_ "B") in
@@ -154,7 +154,7 @@ let setup_coq () =
       ntn_decl_scope = Some scope ;
       ntn_decl_modifiers = [ CAst.make (Vernacexpr.SetLevel 70)
       ; CAst.make (Vernacexpr.SetOnlyPrinting)
-      ; CAst.make (Vernacexpr.SetAssoc Gramlib.Gramext.RightA) ] ;
+      ; CAst.make (Vernacexpr.SetAssoc Notationextern.RightA) ] ;
       ntn_decl_loc = None ;
     }) in
   ()

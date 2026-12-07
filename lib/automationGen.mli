@@ -45,7 +45,7 @@ end
 module NotationGen : sig
   open Vernacexpr
 
-  type g_assoc = Gramlib.Gramext.g_assoc
+  type g_assoc = Notationextern.g_assoc
   type t = VarConstr
          | VarInst
          | Var
