@@ -7,7 +7,7 @@
   rocq-runtime.plugins.ltac
   rocq-runtime.vernac
   rocq-runtime.interp
-  rocq-runtime.gramlib
+  rocq-runtime.parsing
   angstrom
   ocamlgraph)
  (flags
